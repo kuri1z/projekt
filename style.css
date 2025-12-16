@@ -1,0 +1,21 @@
+.box{
+    border:2px solid #1f5a8a;
+    padding:8px;
+    display:flex;
+    flex-wrap:wrap;
+    gap:6px;
+    align-items:flex-start;
+    width:720px;
+    box-sizing:border-box;
+    background:#fff;
+  }
+  button{border:1px solid #bbb;background:#fff;padding:4px 6px;cursor:pointer;border-radius:3px}
+  button:active{transform:translateY(1px)}
+  .emoji{width:20px;height:20px;display:block;object-fit:contain}
+  input{padding:4px 6px;width:180px;box-sizing:border-box}
+  
+  /* výstup zabírá celý řádek; zarovnáno pod levým smajlíkem díky padding-left = .box padding */
+  #output{flex-basis:100%;margin-top:6px;padding-left:8px}
+  #output p{margin:2px 0;font-size:14px}
+  #hist{white-space:normal;word-break:break-word}
+  #last img,#hist img{vertical-align:middle;height:20px}
