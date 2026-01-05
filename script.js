@@ -14,15 +14,15 @@ document.addEventListener('DOMContentLoaded',()=>{
     if(!btn) return;
     const src = btn.dataset.src;
     const img = `<img src="${src}" alt="" height="20">`;
-    last.innerHTML = img;            
-    historyHtml += img;              
+    last.innerHTML = img;
+    historyHtml += img + ' ';
     hist.innerHTML = historyHtml;
     btn.blur();
   });
 
   addBtn.addEventListener('click',()=>{
     const v = custom.value.trim(); if(!v) return;
-    historyHtml += `<span>${escapeHtml(v)}</span>`;
+    historyHtml += `<span>${escapeHtml(v)}</span> `;
     hist.innerHTML = historyHtml;
     custom.value=''; custom.focus();
     addBtn.blur();
